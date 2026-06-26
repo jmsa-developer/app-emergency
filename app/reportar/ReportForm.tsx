@@ -224,7 +224,7 @@ export default function ReportForm({ user }: ReportFormProps) {
 
         // Insert into post_photos table
         const { error: photoDbError } = await supabase
-          .from('post-photos')
+          .from('post_photos')
           .insert({
             post_id: postId,
             photo_url: publicUrl
